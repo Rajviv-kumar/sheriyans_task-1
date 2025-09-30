@@ -15,7 +15,7 @@ html,body{
     color: white;
     height: 200px;
     text-align: center;
-    padding: 50px;
+    padding: 50px ;
 }
 
 .head{
@@ -23,7 +23,7 @@ html,body{
 }
 
 .container{
-    padding: 80px;
+    padding: 80px 160px;
    
     text-align: center;
     
@@ -37,16 +37,13 @@ html,body{
 
 .about-text{
     margin-top: 20px;
+    color: gray;
+    font-size: 20px;
 }
 
-
-
-.about-text{
-    color: gray
-}
 
 .box{
-    width: 1040px;
+   
     /* border: 2px solid black; */
     text-align: center;
     padding:50px 150px;
